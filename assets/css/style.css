@@ -1,0 +1,56 @@
+:root {
+    --lapoo-yellow: #f4b400;
+    --lapoo-yellow-deep: #e5a600;
+    --lapoo-ink: #212529;
+    --lapoo-muted: #6c757d;
+    --lapoo-surface: #ffffff;
+    --lapoo-soft: #fff8e5;
+    --lapoo-border: rgba(33, 37, 41, .10);
+}
+html { scroll-behavior: smooth; }
+body { min-height: 100vh; background: var(--bs-body-bg); }
+.lapoo-navbar { background: var(--bs-body-bg); }
+.lapoo-brand { color: var(--bs-emphasis-color); font-size: 1.65rem; font-weight: 900; letter-spacing: -.06em; text-decoration: none; }
+.lapoo-brand span { color: var(--lapoo-yellow-deep); }
+.lapoo-search { width: min(100%, 560px); gap: .5rem; }
+.lapoo-search .form-control { min-width: 0; border-radius: 999px; padding-left: 1rem; }
+.lapoo-search .btn { border-radius: 999px; padding-inline: 1.25rem; }
+.btn-warning { --bs-btn-bg: var(--lapoo-yellow); --bs-btn-border-color: var(--lapoo-yellow); --bs-btn-hover-bg: var(--lapoo-yellow-deep); --bs-btn-hover-border-color: var(--lapoo-yellow-deep); --bs-btn-color: #211b0b; --bs-btn-hover-color: #211b0b; }
+.hero-panel { background: linear-gradient(120deg, #fff7df 0%, #fff 70%); border: 1px solid #f5e6b5; border-radius: 1.5rem; padding: clamp(1.5rem, 4vw, 3.25rem); overflow: hidden; }
+.hero-kicker { color: #916800; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: .75rem; }
+.hero-title { font-weight: 900; letter-spacing: -.055em; line-height: 1.02; max-width: 650px; }
+.hero-title span { color: #d89b00; }
+.hero-art { font-size: clamp(5rem, 12vw, 9rem); text-align: center; filter: drop-shadow(0 12px 10px rgba(0,0,0,.10)); }
+.section-heading { font-weight: 850; letter-spacing: -.035em; }
+.manga-card { height: 100%; border: 1px solid var(--lapoo-border); border-radius: 1rem; overflow: hidden; background: var(--bs-body-bg); transition: transform .2s ease, box-shadow .2s ease; }
+.manga-card:hover { transform: translateY(-4px); box-shadow: 0 1rem 2.25rem rgba(0,0,0,.09); }
+.manga-cover-wrap { background: #f3f0e8; height: 255px; position: relative; overflow: hidden; }
+.manga-cover { width: 100%; height: 100%; object-fit: cover; }
+.manga-card .card-body { padding: 1rem; }
+.manga-title { font-size: .98rem; font-weight: 800; line-height: 1.35; min-height: 2.65em; }
+.manga-author { font-size: .83rem; color: var(--bs-secondary-color); }
+.manga-price { font-size: 1rem; font-weight: 850; color: var(--bs-emphasis-color); }
+.detail-cover { width: 100%; max-height: 540px; object-fit: contain; background: #f4f0e6; border-radius: 1.25rem; }
+.content-panel { border: 1px solid var(--lapoo-border); border-radius: 1.25rem; background: var(--bs-body-bg); padding: clamp(1rem, 3vw, 2rem); }
+.form-panel { width: min(100%, 520px); margin-inline: auto; border: 1px solid var(--lapoo-border); border-radius: 1.25rem; padding: clamp(1.25rem, 4vw, 2.25rem); background: var(--bs-body-bg); box-shadow: 0 1rem 3rem rgba(0,0,0,.05); }
+.table > :not(caption) > * > * { background-color: transparent; }
+.cart-thumb { width: 72px; height: 90px; object-fit: cover; border-radius: .5rem; background: #f4f0e6; }
+.summary-card { border: 1px solid var(--lapoo-border); border-radius: 1rem; padding: 1.25rem; background: var(--bs-body-bg); }
+.lapoo-footer { border-top: 1px solid var(--lapoo-border); background: var(--bs-tertiary-bg); }
+.footer-brand { font-size: 1.25rem; }
+.admin-sidebar-link { display: block; color: var(--bs-body-color); text-decoration: none; padding: .7rem .85rem; border-radius: .65rem; }
+.admin-sidebar-link:hover, .admin-sidebar-link.active { background: rgba(244,180,0,.17); color: var(--bs-emphasis-color); }
+.stat-card { border: 1px solid var(--lapoo-border); border-radius: 1rem; padding: 1.25rem; background: var(--bs-body-bg); height: 100%; }
+.empty-state { border: 1px dashed var(--lapoo-border); border-radius: 1rem; padding: 3rem 1rem; text-align: center; }
+.theme-toggle { min-width: 38px; }
+[data-bs-theme="dark"] { --lapoo-border: rgba(255,255,255,.12); }
+[data-bs-theme="dark"] .hero-panel { background: linear-gradient(120deg, #332b16 0%, #212529 78%); border-color: #64501b; }
+[data-bs-theme="dark"] .hero-kicker { color: #f4d57a; }
+[data-bs-theme="dark"] .hero-title span { color: #ffd45c; }
+[data-bs-theme="dark"] .manga-cover-wrap, [data-bs-theme="dark"] .detail-cover { background: #343434; }
+[data-bs-theme="dark"] .lapoo-footer { background: #191c1f; }
+@media (max-width: 575.98px) {
+    .manga-cover-wrap { height: 220px; }
+    .lapoo-search { flex-direction: row; }
+    .hero-panel { border-radius: 1rem; }
+}
